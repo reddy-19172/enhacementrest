@@ -1,0 +1,20 @@
+.tabs {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.tab {
+  border: none;
+  background: transparent;
+  padding: 10px;
+  font-size: 16px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab.active {
+  color: #e53935;
+  border-bottom: 2px solid #e53935;
+}

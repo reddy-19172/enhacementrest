@@ -1,0 +1,86 @@
+.dish-card {
+  display: flex;
+  gap: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.veg-box,
+.nonveg-box {
+  width: 18px;
+  height: 18px;
+  border: 2px solid;
+  margin-top: 6px;
+}
+
+.veg-box {
+  background: green;
+  border-color: green;
+}
+
+.nonveg-box {
+  background: red;
+  border-color: red;
+}
+
+.dish-info {
+  flex: 1;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.desc {
+  color: #777;
+  font-size: 14px;
+}
+
+.calories {
+  color: orange;
+  font-weight: bold;
+}
+
+.custom {
+  color: blue;
+}
+
+.counter {
+  margin-top: 8px;
+  background: green;
+  color: white;
+  display: inline-flex;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.counter button {
+  border: none;
+  background: transparent;
+  color: white;
+  padding: 6px 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.counter p {
+  padding: 0 10px;
+}
+
+.dish-img {
+  width: 100px;
+  border-radius: 8px;
+}
+
+.not-avail {
+  color: red;
+  font-weight: bold;
+}
+
+@media (max-width: 576px) {
+  .dish-card {
+    flex-direction: column;
+  }
+}
